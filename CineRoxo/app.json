@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "CineRoxo",
+    "slug": "cine-roxo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#090909",
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#090909"
+      }
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
