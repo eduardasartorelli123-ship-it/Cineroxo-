@@ -1,0 +1,6 @@
+git config --global user.name eduardasartorelli
+git config --global user.email eduarda.sartorelli123@gmail.com
+
+cd cineroxo
+
+npx expo start
